@@ -24,6 +24,18 @@ youtube.com##div.ytp-variable-speed-panel-preset-button-wrapper:nth-of-type(6) >
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
 
 ! Discord
-discord.com##.nowPlayingColumn__133bf
-discord.com##.button_e6e74f
-discord.com##.buttons__74017 > div.button__74017.button__24af7
+! Hide Nitro, Shop, and Quests tabs in the DMs sidebar
+discord.com##a[href="/store"], a[href="/shop"], a[href="/quest-home"], a[href="/quests"], a[data-list-item-id$="___nitro"], a[data-list-item-id$="___shop"], a[data-list-item-id$="___quests"]
+
+! Hide the Quest promo bar above your user profile in the bottom-left
+discord.com##[data-testid="quest-bar-container"], div[class*="questsContainer_"]
+
+! Hide the Nitro "Send a gift" button in the chat input bar
+discord.com##button[aria-label="Send a gift"], div[aria-label="Send a gift"], [class*="buttons_"] div[aria-label="Send a gift"], [class*="buttons_"] button[aria-label="Send a gift"]
+
+! Hide the Stickers button in the chat bar
+discord.com##[class*="buttons_"] div[aria-label="Open sticker picker"], [class*="buttons_"] button[aria-label="Open sticker picker"]
+
+! Hide the Apps / Games launcher button in the chat bar
+discord.com##[class*="buttons_"] .app-launcher-entrypoint, [class*="buttons_"] div[aria-label="Apps"], [class*="buttons_"] button[aria-label="Apps"]
+
