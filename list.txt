@@ -12,16 +12,19 @@ tracker.gg##.size-inline-rectangle.ad-container.area-aside-ad
 coryn.club##.card-adsense
 
 ! YouTube
-youtube.com##grid-shelf-view-model:nth-of-type(1)
-youtube.com##grid-shelf-view-model:nth-of-type(2)
-youtube.com##grid-shelf-view-model:nth-of-type(3)
-youtube.com##grid-shelf-view-model:nth-of-type(4)
-youtube.com##ytd-horizontal-card-list-renderer.style-scope.ytd-item-section-renderer
-youtube.com##grid-shelf-view-model.ytGridShelfViewModelHost.ytd-item-section-renderer.ytGridShelfViewModelHostHasBottomButton
-youtube.com##ytd-rich-shelf-renderer[elements-per-row][is-shorts][show-bottom-divider][is-truncated][restrict-contents-overflow][style]
-youtube.com##div.ytp-variable-speed-panel-preset-button-wrapper:nth-of-type(6) > .ytp-button.ytp-variable-speed-panel-preset-button.ytp-variable-speed-panel-button
+! Hide Shorts shelves on Home, Subscriptions, and Search (Desktop)
+youtube.com##ytd-rich-shelf-renderer[is-shorts]
+youtube.com##ytd-reel-shelf-renderer
+youtube.com##grid-shelf-view-model:has(h2 span:has-text(/^Shorts$/i))
 
-m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
+! Hide Shorts tab in the left sidebar (Desktop)
+youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
+youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Shorts"])
+
+! Hide Shorts tab and shelves on Mobile (m.youtube.com)
+m.youtube.com##ytm-reel-shelf-renderer
+m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
+
 
 ! Discord
 ! Hide Nitro, Shop, and Quests tabs in the DMs sidebar
