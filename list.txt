@@ -42,3 +42,8 @@ discord.com##[class*="buttons_"] div[aria-label="Open sticker picker"], [class*=
 ! Hide the Apps / Games launcher button in the chat bar
 discord.com##[class*="buttons_"] .app-launcher-entrypoint, [class*="buttons_"] div[aria-label="Apps"], [class*="buttons_"] button[aria-label="Apps"]
 
+discord.com##div[class*="nowPlayingColumn"]
+discord.com##div[class*="listItem"]:has([aria-label="Explore Discoverable Servers"])
+discord.com##div[class*="listItem"]:has([aria-label="Download Apps"])
+discord.com##div[class*="listItem"]:has([aria-label="Discover"])
+discord.com##div[class*="footer"]:has([aria-label*="Discover"])
