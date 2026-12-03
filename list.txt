@@ -25,6 +25,10 @@ youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Shorts"])
 m.youtube.com##ytm-reel-shelf-renderer
 m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
 
+youtube.com##div.ytp-variable-speed-panel-preset-button-wrapper:has-text(3.0)
+youtube.com##div:has(> div.ytp-variable-speed-panel-preset-button-wrapper):style(display: flex !important; justify-content: center !important; gap: 12px !important;)
+youtube.com##div.ytp-variable-speed-panel-preset-button-wrapper:style(width: auto !important; flex: 1 !important;)
+
 
 ! Discord
 ! Hide Nitro, Shop, and Quests tabs in the DMs sidebar
