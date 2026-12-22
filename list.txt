@@ -30,6 +30,12 @@ youtube.com##div:has(> div.ytp-variable-speed-panel-preset-button-wrapper):style
 youtube.com##div.ytp-variable-speed-panel-preset-button-wrapper:style(width: auto !important; flex: 1 !important;)
 
 
+
+
+tanaka0.work##ins.adsbygoogle
+
+
+
 ! Discord
 ! Hide Nitro, Shop, and Quests tabs in the DMs sidebar
 discord.com##a[href="/store"], a[href="/shop"], a[href="/quest-home"], a[href="/quests"], a[data-list-item-id$="___nitro"], a[data-list-item-id$="___shop"], a[data-list-item-id$="___quests"]
